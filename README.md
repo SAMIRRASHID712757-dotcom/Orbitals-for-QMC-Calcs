@@ -49,14 +49,15 @@ Numerical methods are used to evaluate the resulting functions, examine their be
 ## Repository Structure
 
 ```text
-.
-├── src/
-├── tests/
-├── examples/
-├── results/
-├── docs/
+QMC-Orbitals/
+│
+├── orbital_functions.py
+├── README.md
 ├── requirements.txt
-└── README.md
+├── .gitignore
+│
+└── docs/
+    └── mathematical_derivations.md
 ```
 
 ## Validation
